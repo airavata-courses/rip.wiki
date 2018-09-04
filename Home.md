@@ -5,7 +5,7 @@ We are developing an online file repository (similar to Google drive) that allow
 
 The files are then parsed and required information / metadata are extracted and uploaded into a database which are then used for further processing.
 
-# Technologies used (to be updated later)
+# Technologies used (to be updated as we progress)
 * Backend:
     1. OpenJPA
     2. Apache Thrift
