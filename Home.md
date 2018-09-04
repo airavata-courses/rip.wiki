@@ -17,3 +17,13 @@ The files are then parsed and required information / metadata are extracted and 
 # Napkin Diagram
 ![](https://raw.githubusercontent.com/airavata-courses/rip/master/uml_SGA.jpg)
 
+# User Story
+* The user will be able to upload the files in the portal.
+* Once the files are uploaded the user will get notified when the file is parsed and ready.
+* The user can see the list of uploaded files and can select the required file to view the metadata information.
+* The user can also delete any uploaded files along with all its metadata.​
+
+# Value Proportion
+* The main purpose of the project is to fetch data that has been measured using instruments and create an appropriate gateway for it.
+* To ensure the project is maintainable by using Microservices.
+
