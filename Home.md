@@ -1,5 +1,7 @@
 # Welcome to the rip wiki!
 
+For setting up project for assignment 1 go [here]()
+
 # Idea
 We are developing an online file repository (similar to Google drive) that allows the user to upload files which consists of metadata about the light frequencies generated from a device used in the experiment under consideration.
 
