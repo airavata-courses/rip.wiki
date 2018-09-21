@@ -9,6 +9,7 @@ create a new directory for each branch.
 
 ## To set up thrift server:
 1. pull the code from the github using the following command
+
     `git clone -b ThriftServer https://github.com/airavata-courses/rip.git`
 2. Navigate into the folder using command prompt and type the following command
     `mvn clean install`
