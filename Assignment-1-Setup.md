@@ -35,3 +35,8 @@ Steps to run KafkaByte Extractor
 4. Run the Program 
    rip/src/main/java/com/kafka/extractor/Extractor.java
    
+Steps to run Front-End Module
+
+ *** Note : Start Thrift Server Before Django_Module ***
+1. To run Django_Module
+   Run server Manage.py
