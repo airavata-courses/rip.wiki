@@ -23,3 +23,15 @@ create a new directory for each branch.
     2. http://localhost:8888/download - for file download service
     3. http://localhost:8888/echo - for message echo service
 
+Steps to run KafkaByte Extractor
+
+1. Start the Zookeeper by the command zkserver
+
+2. Start kafka 
+   C:\kafka_2.12-2.0.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
+
+3. Start MongoDB database
+   
+4. Run the Program 
+   rip/src/main/java/com/kafka/extractor/Extractor.java
+   
