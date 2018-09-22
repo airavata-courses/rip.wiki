@@ -4,6 +4,7 @@
 1. Maven
 2. MongoDB
 3. Python3
+4. Django
 
 create a new directory for each branch.
 
@@ -39,4 +40,4 @@ Steps to run Front-End Module
 
  *** Note : Start Thrift Server Before Django_Module ***
 1. To run Django_Module
-   Run server Manage.py
+   python manage.py runserver
