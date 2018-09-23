@@ -45,6 +45,7 @@
    
 5. Run the Program 
     `mvn clean install`
+
     `java -jar target/spring-boot-kafka-consumer-example-0.0.1-SNAPSHOT.jar`
     
 ## Steps to run Front-End Module
