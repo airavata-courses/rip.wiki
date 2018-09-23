@@ -36,8 +36,13 @@ create a new directory for each branch.
     `C:\kafka_versionNumber>\bin\windows> kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic1`
 
 3. Start MongoDB database
+
+4. Clone the branch KafkaByte with the following command
+
+    `git clone -b KafkaByte https://github.com/airavata-courses/rip.git`
    
-4. Run the Program 
+5. Run the Program 
+
    `rip/src/main/java/com/kafka/extractor/Extractor.java`
    
 ## Steps to run Front-End Module
