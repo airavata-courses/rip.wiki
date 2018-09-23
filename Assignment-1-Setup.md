@@ -30,7 +30,10 @@ create a new directory for each branch.
 
 2. Start kafka 
 
-   `C:\kafka_2.12-2.0.0>.\bin\windows\kafka-server-start.bat .\config\server.properties`
+   `C:\kafka_versionNumber> .\bin\windows\kafka-server-start.bat .\config\server.properties`
+3. Create a topic called topic1 in kafka
+
+    `C:\kafka_versionNumber>\bin\windows> kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic1`
 
 3. Start MongoDB database
    
