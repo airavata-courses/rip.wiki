@@ -30,12 +30,12 @@ create a new directory for each branch.
 
 2. Start kafka 
 
-   C:\kafka_2.12-2.0.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
+   `C:\kafka_2.12-2.0.0>.\bin\windows\kafka-server-start.bat .\config\server.properties`
 
 3. Start MongoDB database
    
 4. Run the Program 
-   rip/src/main/java/com/kafka/extractor/Extractor.java
+   `rip/src/main/java/com/kafka/extractor/Extractor.java`
    
 ## Steps to run Front-End Module
 
