@@ -6,7 +6,9 @@
 3. Python3
 4. Django
 
-create a new directory for each branch.
+*** Note:
+1. Create a new directory for each branch. 
+2. Create a new Directory in C:\ call it _sharedDirectory_ ***
 
 ## To set up thrift server:
 1. pull the code from the github using the following command
