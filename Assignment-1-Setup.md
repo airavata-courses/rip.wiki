@@ -29,6 +29,7 @@ Steps to run KafkaByte Extractor
 1. Start the Zookeeper by the command zkserver
 
 2. Start kafka 
+
    C:\kafka_2.12-2.0.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
 
 3. Start MongoDB database
@@ -36,7 +37,7 @@ Steps to run KafkaByte Extractor
 4. Run the Program 
    rip/src/main/java/com/kafka/extractor/Extractor.java
    
-Steps to run Front-End Module
+## Steps to run Front-End Module
 
  *** Note : Start Thrift Server Before Django_Module ***
 1. To run Django_Module
