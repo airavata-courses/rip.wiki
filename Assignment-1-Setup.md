@@ -44,9 +44,9 @@
     `git clone -b KafkaByte https://github.com/airavata-courses/rip.git`
    
 5. Run the Program 
-
-   `rip/src/main/java/com/kafka/extractor/Extractor.java`
-   
+    `mvn clean install`
+    `java -jar target/spring-boot-kafka-consumer-example-0.0.1-SNAPSHOT.jar`
+    
 ## Steps to run Front-End Module
 
  **Note :** Start Thrift Server Before Django_Module.
