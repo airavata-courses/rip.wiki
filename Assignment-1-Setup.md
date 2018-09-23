@@ -24,7 +24,7 @@ create a new directory for each branch.
     2. http://localhost:8888/download - for file download service
     3. http://localhost:8888/echo - for message echo service
 
-Steps to run KafkaByte Extractor
+## Steps to run KafkaByte Extractor
 
 1. Start the Zookeeper by the command zkserver
 
