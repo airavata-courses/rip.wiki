@@ -6,7 +6,7 @@
 3. Python3
 4. Django
 
-** Note: **
+**Note:**
 1. Create a new directory for each branch. 
 2. Create a new Directory in C:\ call it _sharedDirectory_.
 
@@ -49,6 +49,6 @@
    
 ## Steps to run Front-End Module
 
- ** Note : ** Start Thrift Server Before Django_Module.
+ **Note :** Start Thrift Server Before Django_Module.
 1. To run Django_Module
    python manage.py runserver
