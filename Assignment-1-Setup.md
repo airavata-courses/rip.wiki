@@ -54,7 +54,7 @@
  **Note :** Start Thrift Server Before Django_Module.
 1. To run Django_Module
 
-   `git clone -b MongoDB_Connection_Example https://github.com/airavata-courses/rip.git`
+   `git clone -b Django_Module https://github.com/airavata-courses/rip.git`
 
    `cd rip`
 
