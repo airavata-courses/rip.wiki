@@ -55,13 +55,17 @@ Download kafka from [here](https://kafka.apache.org/downloads) extract the conte
 
 Download the required distribution files from the official website for zookeeper and kafka as mentioned above.
 
+### Zookeeper
+
 1. Extract the tar file and navigate inside the folder
 
 `$ tar -zxf zookeeper-<version>.tar.gz
 $ cd zookeeper-<version>`
+
 2. Make a folder call it data
 
 `$ mkdir data`
+
 3. Open zoo.conf file and change to the following configuration
 
 `$ vi conf/zoo.cfg
@@ -75,6 +79,23 @@ syncLimit = 2`
 4. To start the server type the following
 
 `$ bin/zkServer.sh start`
+
+### Kafka
+
+1. Extract the tar files as follows and navigate inside
+
+`$ tar -zxf kafka_<version> tar.gz
+$ cd kafka_2.11.0.9.0.0`
+
+2. Start kafka with the following command
+
+`bin/kafka-server-start.sh config/server.properties`
+
+### To run:
+
+1. Create a topic called _topic1_ with the following command
+
+`./kafka-topics.sh --create  --topic topic1 --zookeeper localhost:2181 --partitions 1 --replication-factor 1`
 
 ## References:
 1. https://dzone.com/articles/running-apache-kafka-on-windows-os
