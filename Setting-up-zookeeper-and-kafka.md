@@ -99,3 +99,5 @@ $ cd kafka_2.11.0.9.0.0`
 
 ## References:
 1. https://dzone.com/articles/running-apache-kafka-on-windows-os
+2. https://www.tutorialspoint.com/apache_kafka/apache_kafka_installation_steps.htm
+3. https://gist.github.com/pkafel/7cca260427532bf64c58407964c623d2
