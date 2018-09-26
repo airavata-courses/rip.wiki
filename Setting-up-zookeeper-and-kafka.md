@@ -1,6 +1,11 @@
 # This page helps setting up zookeeper and kafka on windows and Linux systems
 
 ## Windows:
+download zookeeper from [here](https://zookeeper.apache.org/) and extract the contents.
+download kafka from [here](https://kafka.apache.org/downloads) extract the contents.
+
+**Note:** Download the binaries
+
 1. Goto your Zookeeper config directory. For me its C:\zookeeper\conf
 
 2. Rename file “zoo_sample.cfg” to “zoo.cfg”
