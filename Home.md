@@ -1,7 +1,5 @@
 # Welcome to the rip wiki!
 
-**UPDATE:** There is a backup client called "MightWorkClient.java" inside the ThriftServer module. Use this client just in case the Django_module does not work.
-
 For setting up project for assignment 1 go [here](https://github.com/airavata-courses/rip/wiki/Assignment-1-Setup)
 
 # Idea
