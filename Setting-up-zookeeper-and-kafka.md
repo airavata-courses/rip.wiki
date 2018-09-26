@@ -1,8 +1,9 @@
 # This page helps setting up zookeeper and kafka on windows and Linux systems
 
 ## Windows:
-download zookeeper from [here](https://zookeeper.apache.org/) and extract the contents.
-download kafka from [here](https://kafka.apache.org/downloads) extract the contents.
+Download zookeeper from [here](https://zookeeper.apache.org/) and extract the contents.
+
+Download kafka from [here](https://kafka.apache.org/downloads) extract the contents.
 
 **Note:** Download the binaries
 
