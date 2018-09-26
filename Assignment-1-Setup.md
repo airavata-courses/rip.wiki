@@ -9,6 +9,7 @@
 **Note:**
 1. Create a new directory for each branch. 
 2. Create a new Directory in C:\ call it _sharedDirectory_.
+3. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
 
 ## To set up thrift server:
 1. pull the code from the github using the following command
@@ -28,15 +29,8 @@
 
 ## Steps to run KafkaByte Extractor
 
-1. Start the Zookeeper by the command zkserver
-
-2. Start kafka 
-
-   `C:\kafka_versionNumber> .\bin\windows\kafka-server-start.bat .\config\server.properties`
-3. Create a topic called topic1 in kafka
-
-    `C:\kafka_versionNumber>\bin\windows> kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic1`
-
+1. Start the Zookeeper and kafka
+2. Create a topic called topic1 (for help visit [here](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) for steps to configure kafka and zookeeper)
 3. Start MongoDB database
 
 4. Clone the branch KafkaByte with the following command
