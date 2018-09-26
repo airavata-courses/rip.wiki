@@ -1,5 +1,7 @@
 # To set up the project for assignment 1:
 
+**UPDATE:** There is a backup client called "MightWorkClient.java" inside the ThriftServer module. Use this client just in case the Django_module does not work.
+
 ## Required dependencies and tools:
 1. Maven
 2. MongoDB
