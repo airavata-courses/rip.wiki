@@ -53,6 +53,28 @@ Download kafka from [here](https://kafka.apache.org/downloads) extract the conte
 
 ## Linux:
 
+Download the required distribution files from the official website for zookeeper and kafka as mentioned above.
+
+1. Extract the tar file and navigate inside the folder
+
+`$ tar -zxf zookeeper-<version>.tar.gz
+$ cd zookeeper-<version>`
+2. Make a folder call it data
+
+`$ mkdir data`
+3. Open zoo.conf file and change to the following configuration
+
+`$ vi conf/zoo.cfg
+
+tickTime = 2000
+dataDir = /path/to/zookeeper/data
+clientPort = 2181
+initLimit = 5
+syncLimit = 2`
+
+4. To start the server type the following
+
+`$ bin/zkServer.sh start`
 
 ## References:
 1. https://dzone.com/articles/running-apache-kafka-on-windows-os
