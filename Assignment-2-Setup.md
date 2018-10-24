@@ -80,12 +80,12 @@ c)Axios
     `npm run dev`
 
 ## Steps to run MongoManager1.1 Module
-Clone the branch MongoManager1.1 with the following command
+1. Clone the branch MongoManager1.1 with the following command
+   
+     git clone -b MongoManager1.1 https://github.com/airavata-courses/rip.git
 
-git clone -b MongoManager1.1 https://github.com/airavata-courses/rip.git
+2. Run the Program
 
-Run the Program
-
-mvn clean install
+      mvn clean install
 
 
