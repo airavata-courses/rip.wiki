@@ -56,6 +56,9 @@
 
    `cd rip`
 1) Run Django using the following command:
+
    `python manage.py runserver`
+
 2)Switch to a new terminal and run VueJs using the following command:
+
     `npm run dev`
