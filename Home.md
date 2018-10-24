@@ -17,7 +17,7 @@ The files are then parsed and required information / metadata are extracted and 
     2. VueJS
 
 # Napkin Diagram
-![](https://raw.githubusercontent.com/airavata-courses/rip/master/napkin_diagram.pdf)
+![](https://raw.githubusercontent.com/airavata-courses/rip/master/napkin_drawing_a2.jpg)
 
 # User Story
 * The user will be able to upload the files in the portal.
