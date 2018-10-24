@@ -1,0 +1,57 @@
+# To set up the project for Assignment 2:
+
+**UPDATE:** There is a backup client called "MightWorkClient.java" inside the ThriftServer module. Use this client just in case the Django_module does not work.
+
+## Required dependencies and tools:
+1. Maven
+2. MongoDB
+3. Python3
+4. Django
+
+**Note:**
+1. Create a new directory for each branch. 
+2. Create a new Directory in C:\ call it _sharedDirectory_.
+3. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
+
+## To set up thrift server:
+1. pull the code from the github using the following command
+
+    `git clone -b ThriftServer https://github.com/airavata-courses/rip.git`
+2. Navigate into the folder using command prompt and type the following command
+
+    `mvn clean install`
+3. Go into target folder and type the following
+
+    `java -jar UploadAPI-0.0.1-SNAPSHOT.jar`
+4. The server should start running o localhost:8888 to verify head over to the following [link](http://localhost:8888/welcome)
+5. The following are the services offered by the server
+    1. http://localhost:8888/upload - for file upload service
+    2. http://localhost:8888/download - for file download service
+    3. http://localhost:8888/echo - for message echo service
+
+## Steps to run KafkaByte Extractor
+
+1. Start the Zookeeper and kafka
+2. Create a topic called topic1 (for help visit [here](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) for steps to configure kafka and zookeeper)
+3. Start MongoDB database
+
+4. Clone the branch KafkaByte with the following command
+
+    `git clone -b KafkaByte https://github.com/airavata-courses/rip.git`
+   
+5. Run the Program 
+
+    `mvn clean install`
+
+    `java -jar target/spring-boot-kafka-consumer-example-0.0.1-SNAPSHOT.jar`
+    
+## Steps to run Front-End Module
+
+ **Note :** Start Thrift Server Before Django_Module.
+1. To run Django_Module
+
+   `git clone -b Django_Module https://github.com/airavata-courses/rip.git`
+
+   `cd rip`
+
+   `python manage.py runserver`
