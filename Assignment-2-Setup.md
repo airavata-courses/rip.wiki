@@ -7,6 +7,8 @@
 2. MongoDB
 3. Python3
 4. Django
+5. NodeJs
+6. VueJs
 
 **Note:**
 1. Create a new directory for each branch. 
@@ -47,11 +49,13 @@
     
 ## Steps to run Front-End Module
 
- **Note :** Start Thrift Server Before Django_Module.
-1. To run Django_Module
+ **Note :** Start Thrift Server Before the Front_end Module.
+1. To run Front_end Module
 
-   `git clone -b Django_Module https://github.com/airavata-courses/rip.git`
+   `git clone -b Front_end Module https://github.com/airavata-courses/rip.git`
 
    `cd rip`
-
+1) Run Django using the following command:
    `python manage.py runserver`
+2)Switch to a new terminal and run VueJs using the following command:
+    `npm run dev`
