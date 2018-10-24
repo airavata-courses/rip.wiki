@@ -78,3 +78,14 @@ c)Axios
 2)Switch to a new terminal tab and run VueJs using the following command:
 
     `npm run dev`
+
+## Steps to run MongoManager1.1 Module
+Clone the branch MongoManager1.1 with the following command
+
+git clone -b MongoManager1.1 https://github.com/airavata-courses/rip.git
+
+Run the Program
+
+mvn clean install
+
+
