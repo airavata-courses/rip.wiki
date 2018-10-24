@@ -46,6 +46,21 @@
     `mvn clean install`
 
     `java -jar target/spring-boot-kafka-consumer-example-0.0.1-SNAPSHOT.jar`
+
+## Setup Front-end Requirements
+
+1. For Django , you need to have the following installed:
+
+a) Python3
+b)PIP
+c)venv
+
+2. For VueJs , you need to have the following installed:
+
+a)npm
+b)Vue Cli
+c)Axios
+
     
 ## Steps to run Front-End Module
 
@@ -55,10 +70,11 @@
    `git clone -b Front_end Module https://github.com/airavata-courses/rip.git`
 
    `cd rip`
+
 1) Run Django using the following command:
 
    `python manage.py runserver`
 
-2)Switch to a new terminal and run VueJs using the following command:
+2)Switch to a new terminal tab and run VueJs using the following command:
 
     `npm run dev`
