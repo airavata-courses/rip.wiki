@@ -27,9 +27,9 @@
 4. The server should start running on localhost:8888 to verify head over to the following [link](http://localhost:8888/welcome)
 5. The following are the services offered by the server
     1. http://localhost:8888/upload - for file upload service
-    2. http://localhost:8888/download - for file download service and getting list of files
-    3. http://localhost:8888/echo - for message echo service
-    4. http://localhost:8888/getjsonfile - for getting the coordinates of the element in the file
+    2. http://localhost:8888/download - for file download service and getting list of files*
+    3. http://localhost:8888/echo - for message echo service*
+    4. http://localhost:8888/getjsonfile - for getting the coordinates of the element in the file*
 
 ## Steps to run JSONParser
 1. pull the code from the github using the following command
@@ -105,3 +105,4 @@
     2. http://localhost:8810/getjsonfile - for obtaining a the coordinates for the given experiment
 
 
+**Note: the * services are not available to test directly from the front end as of now. They are still available to test with the mightworkclient.java inside the ThriftServer1.0 project. All the features can be tested by running this client.**
