@@ -12,13 +12,12 @@
 
 **Note:**
 1. Create a new directory for each branch. 
-2. Create a new Directory in C:\ call it _sharedDirectory_.
-3. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
+2. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
 
 ## To set up thrift server:
 1. pull the code from the github using the following command
 
-    `git clone -b ThriftServer https://github.com/airavata-courses/rip.git`
+    `git clone -b ThriftServer1.0 https://github.com/airavata-courses/rip.git`
 2. Navigate into the folder using command prompt and type the following command
 
     `mvn clean install`
@@ -28,8 +27,9 @@
 4. The server should start running o localhost:8888 to verify head over to the following [link](http://localhost:8888/welcome)
 5. The following are the services offered by the server
     1. http://localhost:8888/upload - for file upload service
-    2. http://localhost:8888/download - for file download service
+    2. http://localhost:8888/download - for file download service and getting list of files
     3. http://localhost:8888/echo - for message echo service
+    4. http://localhost:8888/getjsonfile - for getting the coordinates of the element in the file
 
 ## Steps to run KafkaByte Extractor
 
