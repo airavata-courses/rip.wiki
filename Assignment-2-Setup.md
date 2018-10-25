@@ -85,10 +85,8 @@ c)Axios
 2)Switch to a new terminal tab and run VueJs using the following command:
 
       `cd django_vue_try1`
-
    
       `npm install`
-
 
       `npm run dev`
 
