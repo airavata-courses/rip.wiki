@@ -105,4 +105,4 @@
     2. http://localhost:8810/getjsonfile - for obtaining a the coordinates for the given experiment
 
 
-**Note:** the * services are not available to test directly from the front end as of now. They are still available to test with the mightworkclient.java inside the ThriftServer1.0 project. All the features can be tested by running this client.
+**Note:** The services marked by * are not available to test directly from the front end as of now. They are still available to test with the mightworkclient.java inside the ThriftServer1.0 project. All the features can be tested by running this client.
