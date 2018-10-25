@@ -72,8 +72,6 @@ c)Axios
    `cd rip`
 
    `cd django_vue_try1`
-   
-
 
 1) Run Django using the following command:
 
