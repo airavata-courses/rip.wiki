@@ -14,7 +14,7 @@
 1. Create a new directory for each branch. 
 2. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
 
-## To set up thrift server:
+## To set up thrift server1.0:
 1. pull the code from the github using the following command
 
     `git clone -b ThriftServer1.0 https://github.com/airavata-courses/rip.git`
