@@ -31,6 +31,20 @@
     3. http://localhost:8888/echo - for message echo service
     4. http://localhost:8888/getjsonfile - for getting the coordinates of the element in the file
 
+## Steps to run JSONParser
+1. pull the code from the github using the following command
+
+    `git clone -b JSONParser https://github.com/airavata-courses/rip.git`
+2. Navigate into the folder using command prompt and type the following command
+
+    `mvn clean install`
+
+3. Go into target folder and type the following
+
+    `java -jar JSONParser-0.0.1-SNAPSHOT`
+4. The server should start running o localhost:8888 and offers the following services:
+    1. http://localhost:8810/getjsonfile - gets the requested file's coordinates
+
 ## Steps to run KafkaByte Extractor
 
 1. Start the Zookeeper and kafka
