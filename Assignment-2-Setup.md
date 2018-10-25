@@ -51,15 +51,15 @@
 
 1. For Django , you need to have the following installed:
 
-a) Python3
-b)PIP
-c)venv
+   a)Python3
+   b)PIP
+   c)venv
 
 2. For VueJs , you need to have the following installed:
 
-a)npm
-b)Vue Cli
-c)Axios
+   a)npm
+   b)Vue Cli
+   c)Axios
 
     
 ## Steps to run Front-End Module
