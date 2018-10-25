@@ -110,5 +110,9 @@
     1. http://localhost:8810/insertservice - for inserting a set of generated coordinates for a particular experiment
     2. http://localhost:8810/getjsonfile - for obtaining a the coordinates for the given experiment
 
+**Note:** There is no need to install mongoDB on the system as we are using a hosted solution.
+
 ## Disclaimer
 The services marked by * are not available to test directly from the front end as of now. They are still available to test with the mightworkclient.java inside the ThriftServer1.0 project. All the features can be tested by running this client.
+
+
