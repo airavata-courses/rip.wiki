@@ -67,15 +67,26 @@ c)Axios
  **Note :** Start Thrift Server Before the Front_end Module.
 1. To run Front_end Module
 
-   `git clone -b Front_end Module https://github.com/airavata-courses/rip.git`
+   `git clone -b Front_end_module_1.0 https://github.com/airavata-courses/rip.git`
 
    `cd rip`
 
+   `cd django_vue_try1'
+   
+
+
 1) Run Django using the following command:
 
+   `cd API`
+
    `python manage.py runserver`
+   
 
 2)Switch to a new terminal tab and run VueJs using the following command:
+
+    `cd django_vue_try1`
+   
+    `npm install`
 
     `npm run dev`
 
