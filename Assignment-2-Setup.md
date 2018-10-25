@@ -84,11 +84,11 @@ c)Axios
 
 2)Switch to a new terminal tab and run VueJs using the following command:
 
-     `cd django_vue_try1`
+      `cd django_vue_try1`
    
-     `npm install`
+      `npm install`
 
-     `npm run dev`
+      `npm run dev`
 
 ## Steps to run MongoManager1.1 Module
 1. Clone the branch MongoManager1.1 with the following command
