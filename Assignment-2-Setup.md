@@ -43,23 +43,7 @@
 
     `java -jar JSONParser-0.0.1-SNAPSHOT`
 4. The server should start running on localhost:8810 and offers the following services:
-    1. http://localhost:8810/getjsonfile - gets the requested file's coordinates
-
-## Steps to run KafkaByte Extractor
-
-1. Start the Zookeeper and kafka
-2. Create a topic called topic1 (for help visit [here](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) for steps to configure kafka and zookeeper)
-3. Start MongoDB database
-
-4. Clone the branch KafkaByte with the following command
-
-    `git clone -b KafkaByte https://github.com/airavata-courses/rip.git`
-   
-5. Run the Program 
-
-    `mvn clean install`
-
-    `java -jar target/spring-boot-kafka-consumer-example-0.0.1-SNAPSHOT.jar`
+    1. http://localhost:8890/getjsonfile - gets the requested file's coordinates
 
 ## Setup Front-end Requirements
 
@@ -87,14 +71,14 @@
 
    `cd django_vue_try1`
 
-1) Run Django using the following command:
+2. Run Django using the following command:
 
     `cd API`
 
     `python manage.py runserver`
    
 
-2)Switch to a new terminal tab and run VueJs using the following command:
+3. Switch to a new terminal tab and run VueJs using the following command:
 
    `cd django_vue_try1`
    
@@ -110,5 +94,13 @@
 2. Run the Program
 
      `mvn clean install`
+
+3. Go into target folder and type the following
+
+    `java -jar JM-0.0.1-SNAPSHOT.jar`
+
+4. The server should start running on localhost:8810 and offers the following services:
+    1. http://localhost:8810/insertservice - for inserting a set of generated coordinates for a particular experiment
+    2. http://localhost:8810/getjsonfile - for obtaining a the coordinates for the given experiment
 
 
