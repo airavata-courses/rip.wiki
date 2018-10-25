@@ -44,11 +44,6 @@
     `java -jar JSONParser-0.0.1-SNAPSHOT`
 4. The server should start running on localhost:8810 and offers the following services:
     1. http://localhost:8890/getjsonfile - gets the requested file's coordinates
-
-## Setup Front-end Requirements
-
-
-
     
 ## Steps to run Front-End Module
 
@@ -66,6 +61,8 @@
    a) npm
    b) Vue Cli
    c) Axios
+
+### Setup
 
 1. To run Front_end Module
 
