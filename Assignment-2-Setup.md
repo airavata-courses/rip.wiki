@@ -13,7 +13,11 @@
 **Note:**
 1. Create a new directory for each branch. 
 2. Before proceeding make sure that you have kafka and zookeeper configured. If not please look at this [link](https://github.com/airavata-courses/rip/wiki/Setting-up-zookeeper-and-kafka) to configure
-
+3. To download some of the test files click on the following links
+    1. [R3B_film 2_em_exc520.csv](http://s000.tinyupload.com/?file_id=19768541751315335799)
+    2. [R3B_film 1_lifetime_em590.csv ](http://s000.tinyupload.com/?file_id=13252446895744495846)
+    3. [R3B_soln 2_em_exc520.csv](http://s000.tinyupload.com/?file_id=60223448523358783062)
+    4. [R3B_soln 2_lifetime_em620.csv](http://s000.tinyupload.com/?file_id=03527940288624510100)
 ## To set up thrift server1.0:
 1. pull the code from the github using the following command
 
