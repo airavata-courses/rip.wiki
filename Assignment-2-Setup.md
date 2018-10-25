@@ -31,6 +31,8 @@
     3. http://localhost:8888/echo - for message echo service*
     4. http://localhost:8888/getjsonfile - for getting the coordinates of the element in the file*
 
+* See disclaimer at the end of the wiki.
+
 ## Steps to run JSONParser
 1. pull the code from the github using the following command
 
