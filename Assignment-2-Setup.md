@@ -24,7 +24,7 @@
 3. Go into target folder and type the following
 
     `java -jar UploadAPI-0.0.1-SNAPSHOT.jar`
-4. The server should start running o localhost:8888 to verify head over to the following [link](http://localhost:8888/welcome)
+4. The server should start running on localhost:8888 to verify head over to the following [link](http://localhost:8888/welcome)
 5. The following are the services offered by the server
     1. http://localhost:8888/upload - for file upload service
     2. http://localhost:8888/download - for file download service and getting list of files
@@ -42,7 +42,7 @@
 3. Go into target folder and type the following
 
     `java -jar JSONParser-0.0.1-SNAPSHOT`
-4. The server should start running o localhost:8888 and offers the following services:
+4. The server should start running on localhost:8810 and offers the following services:
     1. http://localhost:8810/getjsonfile - gets the requested file's coordinates
 
 ## Steps to run KafkaByte Extractor
