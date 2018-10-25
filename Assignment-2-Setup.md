@@ -47,22 +47,26 @@
 
 ## Setup Front-end Requirements
 
-1. For Django , you need to have the following installed:
 
-   a)Python3
-   b)PIP
-   c)venv
-
-2. For VueJs , you need to have the following installed:
-
-   a)npm
-   b)Vue Cli
-   c)Axios
 
     
 ## Steps to run Front-End Module
 
  **Note :** Start Thrift Server Before the Front_end Module.
+
+### Requirements
+1. For Django , you need to have the following installed:
+
+   a) Python3
+   b) PIP
+   c) venv
+
+2. For VueJs , you need to have the following installed:
+
+   a) npm
+   b) Vue Cli
+   c) Axios
+
 1. To run Front_end Module
 
    `git clone -b Front_end_module_1.0 https://github.com/airavata-courses/rip.git`
