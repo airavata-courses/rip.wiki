@@ -4,7 +4,7 @@
 
 ## Required dependencies and tools:
 1. Maven
-2. MongoDB
+2. MongoDB [hosted. No need to install on local system]
 3. Python3
 4. Django
 5. NodeJs
