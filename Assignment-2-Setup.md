@@ -85,7 +85,7 @@ c)Axios
    `cd django_vue_try1`
    
     `npm install`
-
+    
     `npm run dev`
 
 ## Steps to run MongoManager1.1 Module
