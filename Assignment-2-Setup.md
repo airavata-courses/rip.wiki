@@ -71,7 +71,7 @@ c)Axios
 
    `cd rip`
 
-   `cd django_vue_try1'
+   `cd django_vue_try1`
    
 
 
