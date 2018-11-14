@@ -8,7 +8,7 @@ We have used jenkins to deploy various services as a docker container. To be mor
 
 The scaled version consists of two worker nodes with a single manager all in the same swarm.
 
-To obtain an user ID and password to look at our [Jenkins configuration](149.165.156.103:5555) kindly drop us a message.
+To obtain an user ID and password to look at our [Jenkins configuration](http://149.165.156.103:5555) kindly drop us a message.
 
 ## Problems faced:
 Since our application largely deals with files, one of the services was not scalable as it led to file inconsistencies across various nodes. Thus we provided two separate link to test a scaled and an unscaled version.
