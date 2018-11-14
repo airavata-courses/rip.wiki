@@ -10,16 +10,18 @@ The scaled version consists of two worker nodes with a single manager all in the
 
 To obtain an user ID and password to look at our [Jenkins configuration](http://149.165.156.103:5555) kindly drop us a message.
 
-## Thrift end points
-use the scaled or unscaled service's IP as mentioned below along with the port numbers
+## Thrift endpoints
+Use the scaled or unscaled service's IP as mentioned below along with the port numbers
 1. Scaled service: 129.114.104.73
 2. Unscaled service : 149.165.156.103
 
 The following are the services offered by the server
-1. IP:8888/upload - for file upload service
+1. IP:8888/upload - for file upload service*
 2. IP:8888/download - for file download service and getting list of files*
-3. IP:8888/echo - for message echo service*
-4. IP:8888/getjsonfile - for getting the coordinates of the element in the file*
+3. IP:8888/echo - for message echo service
+4. IP:8888/getjsonfile - for getting the coordinates of the element in the file
+
+** * ** : Might not work for scaled service.
 
 ## Problems faced:
 Since our application largely deals with files, one of the services was not scalable as it led to file inconsistencies across various nodes. Thus we provided two separate link to test a scaled and an unscaled version.
