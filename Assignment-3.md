@@ -17,7 +17,7 @@ Since our application largely deals with files, one of the services was not scal
 
 ## Performance graphs:
 1. [GetFile service in scaled mode.](https://getfileservicescaled.herokuapp.com/)
-2. (GetFile service in unscaled mode.)[https://getfileservicesuncaled.herokuapp.com/]
-3. (Echo service in scaled mode.)[https://echoservicescaled.herokuapp.com/index.html]
-4. (Echo service in unscaled mode.)[https://getfileservicesuncaled.herokuapp.com/index.html] 
+2. [GetFile service in unscaled mode.](https://getfileservicesuncaled.herokuapp.com/)
+3. [Echo service in scaled mode.](https://echoservicescaled.herokuapp.com/index.html)
+4. [Echo service in unscaled mode.](https://getfileservicesuncaled.herokuapp.com/index.html)
 
