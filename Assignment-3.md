@@ -21,7 +21,7 @@ The following are the services offered by the server
 3. IP:8888/echo - for message echo service
 4. IP:8888/getjsonfile - for getting the coordinates of the element in the file
 
-**Note* indicates** : Might not work for scaled service.
+**Note * indicates** : Might not work for scaled service.
 For the required files to upload check assignment2 wiki page.
 
 ## Problems faced:
