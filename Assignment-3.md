@@ -9,7 +9,7 @@ We have used jenkins to deploy various services as a docker container. To be mor
 The scaled version consists of two worker nodes with a single manager all in the same swarm.
 
 
-<img src="https://image.ibb.co/kFk8X0/stack.png" alt="stack" border="0">
+<a href="https://ibb.co/iwsoX0"><img src="https://preview.ibb.co/c9dTX0/stack.png" alt="stack" border="0"></a>
 
 
 To obtain an user ID and password to look at our [Jenkins configuration](http://149.165.156.103:5555) kindly drop us a message.
