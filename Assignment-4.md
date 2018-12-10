@@ -28,4 +28,14 @@ and it would need admin privileged for openstack to enable it.
 
 <a href="https://ibb.co/YXJHNsF"><img src="https://i.ibb.co/ypKHNjc/auth-Error.png" alt="auth-Error" border="0"></a>
 
+### Proposed solution 2:
+Instead of using a NAS Storage we could use a google drive.
+The google drive authentication is as follows:
+1) The user navigates to the website, signin and get authenticated with gdrive.
+2) An access token is returned to the front end module, upload and retrieve functionalities are done using the Access token.
 
+<a href="https://ibb.co/4pZnxNK"><img src="https://i.ibb.co/7KJdFyj/3.png" alt="3" border="0"></a>
+
+After uploading the FileID is returned from the gdrive API which is passed on from front end to the thriftserver and then to the JSONParser. The JSONParser downloads the file from gdrive using the FileID and parses it.
+
+The problem here is that there are multiple access tokens to be managed since there are three instances of front end. Thus maintaining a single authentication session was not possible. Moreover the same access token is required all the other services which interacts with gdrive. 
