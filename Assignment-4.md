@@ -18,3 +18,12 @@ Consider the current architectural diagram :
 We can take advantage of a **Network Access Storage (NAS)** which can be used to **mount multiple nodes to the same disk** and all the read and write operations are taken care of by using the **Network File System (NFS) protocol** as shown in the diagram below:
 
 <a href="https://ibb.co/wgy81Wg"><img src="https://i.ibb.co/ZXdvC8X/2.png" alt="2" border="0"></a>
+
+The other problem that we faced was that the infrastructure provided to us does not support this feature as shown below
+<a href="https://ibb.co/2NR0r5B"><img src="https://i.ibb.co/tXnw635/problem.png" alt="problem" border="0"></a>
+
+and it would need admin privileged for openstack to enable it.
+
+<a href="https://ibb.co/YXJHNsF"><img src="https://i.ibb.co/ypKHNjc/auth-Error.png" alt="auth-Error" border="0"></a>
+
+
