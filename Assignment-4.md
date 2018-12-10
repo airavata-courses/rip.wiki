@@ -7,5 +7,8 @@ Some of the major functionalities include:
 2) Allow the user to obtain the JSON information of the metadata, select the required files to generate a graph to view the graph on the webpage.
 
 ## Problems faced
-1) Consider the current architectural diagram  
+Consider the current architectural diagram :
 <a href="https://ibb.co/qBBQpVS"><img src="https://i.ibb.co/H778q3S/1.png" alt="1" border="0"></a>
+
+1. The user uploads the file from the front end module. The file is broken down into multiple chunks which are to be uploaded.
+2. The requests hit one of the three ThriftServer instances and and the first chuck is written to it. The consecutive requests carrying the next chuck gets redirected to any of those three instances. If the chuck is redirect to the same server as that of the previous chunk, the write operations succeeds. If the chunk is redirected to a different instance then operation fails as there are no previously written chunks.
