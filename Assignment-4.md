@@ -15,4 +15,5 @@ Consider the current architectural diagram :
 
 ### Proposed solution 1:
 We can take advantage of a Network Access Storage (NAS) which can be used to mount multiple nodes to the same disk and all the read and write operations are taken care of by using the Network File System (NFS) protocol as shown in the diagram below:
+
 <a href="https://ibb.co/wgy81Wg"><img src="https://i.ibb.co/ZXdvC8X/2.png" alt="2" border="0"></a>
