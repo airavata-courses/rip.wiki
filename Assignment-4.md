@@ -60,3 +60,5 @@ IP: 149.165.156.103
 2. IP:3001/download - for file download service and getting list of files
 3. IP:3001/getallfiles - for getting the list of uploaded files
 4. IP:3001/getjsonfile - for getting the coordinates of the element in the file
+
+Jenkins is hosted [here](http://149.165.156.103:5555). Contact our team to obtain user ID and Password.
