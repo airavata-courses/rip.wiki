@@ -39,3 +39,9 @@ The google drive authentication is as follows:
 After uploading the FileID is returned from the gdrive API which is passed on from front end to the thriftserver and then to the JSONParser. The JSONParser downloads the file from gdrive using the FileID and parses it.
 
 The problem here is that there are multiple access tokens to be managed since there are three instances of front end. Thus maintaining a single authentication session was not possible. Moreover the same access token is required all the other services which interacts with gdrive. 
+
+One possible solution was to have a centralized Access token management system such as IdentityServer/Keycloak 
+
+<a href="https://ibb.co/YccQDbn"><img src="https://i.ibb.co/GWWpsFY/4.png" alt="4" border="0"></a>
+
+
