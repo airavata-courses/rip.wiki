@@ -44,4 +44,19 @@ One possible solution was to have a centralized Access token management system s
 
 <a href="https://ibb.co/YccQDbn"><img src="https://i.ibb.co/GWWpsFY/4.png" alt="4" border="0"></a>
 
+## Project
 
+The website is hosted at this [link](somelink)
+
+for testing the upload functionalities the input files can be found in [Assignment 2 Wiki](https://github.com/airavata-courses/rip/wiki/Assignment-2-Setup)
+
+The various end-points for the thrift server can be found in [Assignment 3 Wiki](https://github.com/airavata-courses/rip/wiki/Assignment-3)
+
+The REST ens-points are as follows:
+
+IP: 149.165.156.103
+
+1. IP:3001/upload - for file upload service
+2. IP:3001/download - for file download service and getting list of files
+3. IP:3001/getallfiles - for getting the list of uploaded files
+4. IP:3001/getjsonfile - for getting the coordinates of the element in the file
