@@ -5,6 +5,7 @@ Goal of assignment 3 implement certain functionalities as requested by the mento
 Some of the major functionalities include:
 1) Allowing the user to view the uploaded files
 2) Allow the user to obtain the JSON information of the metadata, select the required files to generate a graph to view the graph on the webpage.
+3) Another problem we faced was that when the user requests to view the list of files uploaded, the request goes to only one of the three ThriftServers and the list returned is the list of files uploaded to the server processing the request from it's local storage.
 
 ## Problems faced
 Consider the current architectural diagram :
