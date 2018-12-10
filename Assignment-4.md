@@ -9,6 +9,7 @@ Some of the major functionalities include:
 
 ## Problems faced
 Consider the current architectural diagram :
+
 <a href="https://ibb.co/qBBQpVS"><img src="https://i.ibb.co/H778q3S/1.png" alt="1" border="0"></a>
 
 1. The user uploads the file from the front end module. The file is broken down into multiple chunks which are to be uploaded.
@@ -20,6 +21,7 @@ We can take advantage of a **Network Access Storage (NAS)** which can be used to
 <a href="https://ibb.co/wgy81Wg"><img src="https://i.ibb.co/ZXdvC8X/2.png" alt="2" border="0"></a>
 
 The other problem that we faced was that the infrastructure provided to us does not support this feature as shown below
+
 <a href="https://ibb.co/2NR0r5B"><img src="https://i.ibb.co/tXnw635/problem.png" alt="problem" border="0"></a>
 
 and it would need admin privileged for openstack to enable it.
